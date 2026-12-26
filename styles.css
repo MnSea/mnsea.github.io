@@ -104,7 +104,7 @@ footer a,
   gap: 42px;
 }
 .brand {
-  gap: 10px;
+  gap: 6px;
   font-size: 17px;
   font-weight: 650;
   letter-spacing: -0.025em;
@@ -114,6 +114,26 @@ nav {
   gap: 28px;
   color: var(--muted);
   font-size: 14px;
+}
+.language-switch {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  margin-left: auto;
+  border: 1px solid #333337;
+  border-radius: 7px;
+  padding: 2px;
+  font-size: 12px;
+}
+.language-switch a {
+  color: var(--muted);
+  border-radius: 5px;
+  padding: 2px 7px;
+  white-space: nowrap;
+}
+.language-switch a[aria-current="page"] {
+  color: #fff;
+  background: #29292d;
 }
 nav a:hover,
 footer a:hover,
@@ -125,7 +145,7 @@ footer a:hover,
   gap: 12px;
 }
 .bar .actions {
-  margin-left: auto;
+  margin-left: 0;
   gap: 8px;
 }
 .button {
@@ -409,7 +429,6 @@ footer {
   width: 27px;
   height: 27px;
   object-fit: contain;
-  filter: brightness(0) invert(1);
 }
 .protocol-mark {
   display: grid;
@@ -693,6 +712,9 @@ footer svg {
   }
 }
 @media (width<=360px) {
+  .language-switch a {
+    padding-inline: 5px;
+  }
   .button:not(.small) {
     font-size: 13px;
     padding-inline: 9px;

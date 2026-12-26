@@ -10,9 +10,16 @@
       name="description"
       content="MERI 是一款桌面编程工作台。并行运行 Codex、Claude Code 和 OpenCode，把项目决策、Git 版本和待解决的问题带到下一次会话。"
     />
-    <link rel="canonical" href="https://mnsea.github.io/" />
+    <link rel="canonical" href="https://mnsea.github.io/zh/" />
+    <link rel="alternate" hreflang="zh-CN" href="https://mnsea.github.io/zh/" />
+    <link rel="alternate" hreflang="en" href="https://mnsea.github.io/en/" />
+    <link
+      rel="alternate"
+      hreflang="x-default"
+      href="https://mnsea.github.io/zh/"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://mnsea.github.io/" />
+    <meta property="og:url" content="https://mnsea.github.io/zh/" />
     <meta property="og:title" content="MERI · 多智能体编程工作台" />
     <meta
       property="og:description"
@@ -23,16 +30,16 @@
       content="https://mnsea.github.io/assets/chat.png"
     />
     <meta property="og:image:alt" content="MERI 桌面工作台中的智能体会话" />
-    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
-    <link rel="stylesheet" href="styles.css" />
-    <script src="script.js" defer></script>
+    <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+    <link rel="stylesheet" href="/styles.css" />
+    <script src="/script.js" defer></script>
   </head>
   <body id="top">
     <a class="skip" href="#main">跳到主要内容</a>
     <header>
       <div class="wrap bar">
         <a class="brand" href="#top" aria-label="MERI 首页"
-          ><img src="assets/meri.svg" width="30" height="22" alt="" />MERI</a
+          ><img src="/assets/meri.svg" width="22" height="16" alt="" />MERI</a
         >
         <nav aria-label="主导航">
           <a href="#tour">产品预览</a><a href="#workflow">工作流</a
@@ -73,6 +80,10 @@
             查看演示</a
           >
         </div>
+        <div class="language-switch" aria-label="选择语言">
+          <a href="/zh/" lang="zh-CN" aria-current="page">中文</a>
+          <a href="/en/" lang="en">EN</a>
+        </div>
       </div>
     </header>
     <main id="main">
@@ -97,8 +108,8 @@
         </p>
         <h1 id="headline">换个智能体，<wbr />接着写代码</h1>
         <p class="lead">
-          在同一个桌面工作区并行运行 7 种内置智能体，并接入 ACP 兼容客户端。<br />切换会话时，把关键决定、对应的
-          Git 版本和待解决的问题一起带过去。
+          在同一个工作区使用 7 种内置智能体，也可接入 ACP 客户端。<br />换个会话时，接着查看上次的决定、Git
+          记录和待办问题。
         </p>
         <div class="actions">
           <a class="button" href="#tour"
@@ -148,7 +159,7 @@
             aria-controls="panel"
             aria-selected="true"
             tabindex="0"
-            data-image="assets/chat.png"
+            data-image="/assets/chat.png"
             data-alt="MERI 对话记录显示智能体核对周报时执行的命令和发现的缺失文件。"
             data-caption="在对话中展开工具调用，查看命令和执行结果。"
           >
@@ -161,7 +172,7 @@
             aria-controls="panel"
             aria-selected="false"
             tabindex="-1"
-            data-image="assets/session-canvas.png"
+            data-image="/assets/session-canvas.png"
             data-alt="画布上并排显示一个已完成的会话和一个保留输入草稿的会话。"
             data-caption="把多个任务排在同一张画布上，分别查看进度、继续写草稿。"
           >
@@ -174,7 +185,7 @@
             aria-controls="panel"
             aria-selected="false"
             tabindex="-1"
-            data-image="assets/memory-review.png"
+            data-image="/assets/memory-review.png"
             data-alt="发送前的审核界面列出了要共享的摘录、依据和待确认的问题。"
             data-caption="发送前先核对摘录、证据和目标空间。"
           >
@@ -187,7 +198,7 @@
             aria-controls="panel"
             aria-selected="false"
             tabindex="-1"
-            data-image="assets/handoff.png"
+            data-image="/assets/handoff.png"
             data-alt="交接面板展示重试策略的原始发现和团队决定，可以接收到当前草稿。"
             data-caption="展开上轮会话的依据，选好要带走的内容再加入草稿。"
           >
@@ -200,7 +211,7 @@
             aria-controls="panel"
             aria-selected="false"
             tabindex="-1"
-            data-image="assets/task-evidence.png"
+            data-image="/assets/task-evidence.png"
             data-alt="任务证据窗口显示一次记忆引用的来源版本和验证状态。"
             data-caption="从当前回合回查记忆版本、发送回执和验证结果。"
           >
@@ -213,7 +224,7 @@
             aria-controls="panel"
             aria-selected="false"
             tabindex="-1"
-            data-image="assets/providers.png"
+            data-image="/assets/providers.png"
             data-alt="服务商设置列出了 Codex、OpenCode、Claude 和 ACP 的接入选项。"
             data-caption="在本机管理编程智能体，选择会话使用的模型。"
           >
@@ -223,14 +234,14 @@
         <figure role="tabpanel" id="panel" aria-labelledby="tab-chat">
           <a
             class="screen"
-            href="assets/chat.png"
+            href="/assets/chat.png"
             target="_blank"
             rel="noopener"
             title="在新标签页查看原图"
           >
             <img
               id="shot"
-              src="assets/chat.png"
+              src="/assets/chat.png"
               alt="MERI 对话记录显示智能体核对周报时执行的命令和发现的缺失文件。"
               width="1260"
               height="780"
@@ -269,18 +280,15 @@
         <div class="features">
           <article>
             <div class="copy">
-              <h3>确认哪些内容值得留下</h3>
-              <p>
-                重放三次，只生成了一张发票。把这个测试结果和“先保存事件
-                ID，再确认收件”的决定一起记录下来。分享给团队前，逐项核对原文和接收范围。
-              </p>
+              <h3>留住重要决定和证据</h3>
+              <p>记下测试结果和团队决定。分享之前，先核对内容和接收范围。</p>
               <a href="#tour" data-preview="memory-review"
                 >查看记忆审核 <span aria-hidden="true">↑</span></a
               >
             </div>
             <div class="detail review">
               <img
-                src="assets/memory-review.png"
+                src="/assets/memory-review.png"
                 loading="lazy"
                 width="1260"
                 height="780"
@@ -290,10 +298,9 @@
           </article>
           <article>
             <div class="copy">
-              <h3>把问题交给下一个智能体</h3>
+              <h3>把工作交给下一个会话</h3>
               <p>
-                事件 ID
-                应该保留多久？在新会话中展开交接，查看上次的测试结果和团队决定。确认接收后，摘要会先进入草稿，发送前仍能编辑。
+                查看上次的发现和决定，选好要带走的内容。交接内容会放进草稿，发送前可以继续编辑。
               </p>
               <a href="#tour" data-preview="handoff"
                 >查看会话交接 <span aria-hidden="true">↑</span></a
@@ -301,7 +308,7 @@
             </div>
             <div class="detail handoff">
               <img
-                src="assets/handoff.png"
+                src="/assets/handoff.png"
                 loading="lazy"
                 width="1260"
                 height="780"
@@ -317,13 +324,13 @@
           <p>7 种内置智能体，加上 ACP 客户端支持。给不同会话分配各自的任务。</p>
         </div>
         <ul class="providers" aria-label="支持的智能体适配器">
-          <li><img src="assets/codex.png" alt="" />Codex</li>
-          <li><img src="assets/claude.svg" alt="" />Claude Code</li>
-          <li><img src="assets/opencode.svg" alt="" />OpenCode</li>
-          <li><img src="assets/pi.svg" alt="" />Pi</li>
-          <li><img src="assets/antigravity.svg" alt="" />Antigravity</li>
-          <li><img src="assets/grok.svg" alt="" />Grok</li>
-          <li><img src="assets/cline.svg" alt="" />Cline</li>
+          <li><img src="/assets/codex.png" alt="" />Codex</li>
+          <li><img src="/assets/claude.svg" alt="" />Claude Code</li>
+          <li><img src="/assets/opencode.svg" alt="" />OpenCode</li>
+          <li><img src="/assets/pi.svg" alt="" />Pi</li>
+          <li><img src="/assets/antigravity.svg" alt="" />Antigravity</li>
+          <li><img src="/assets/grok.svg" alt="" />Grok</li>
+          <li><img src="/assets/cline.svg" alt="" />Cline</li>
           <li>
             <span class="protocol-mark" aria-hidden="true">协议</span>ACP 客户端
           </li>
@@ -366,11 +373,8 @@
         </div>
       </section>
       <section id="source" class="section" aria-labelledby="licensing">
-        <img src="assets/meri.svg" width="52" height="38" alt="" />
         <h2 id="licensing">源码与许可</h2>
-        <p>
-          MERI 计划采用 GNU AGPLv3（AGPL-3.0-only）。<br />产品源码尚未公开，发布后可在这里访问。
-        </p>
+        <p>MERI 采用 GNU AGPLv3（AGPL-3.0-only）。<br />产品源码暂未公开。</p>
         <div class="actions">
           <a
             class="button"
@@ -398,9 +402,7 @@
       </section>
     </main>
     <footer class="wrap">
-      <a class="brand" href="#top" aria-label="MERI 首页"
-        ><img src="assets/meri.svg" width="30" height="22" alt="" />MERI</a
-      ><span>© MnSea</span
+      <span>© MnSea</span
       ><a
         href="https://github.com/MnSea/mnsea.github.io"
         rel="noopener noreferrer"
