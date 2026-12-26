@@ -624,6 +624,10 @@ footer svg {
   opacity: 1;
   transform: translateY(0);
 }
+.reveal-ready [data-reveal]:focus-within {
+  opacity: 1;
+  transform: translateY(0);
+}
 .reveal-ready .features article[data-reveal]:nth-child(2) {
   transition-delay: 100ms;
 }
