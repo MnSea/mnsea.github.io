@@ -1,10 +1,7 @@
 # Website assets
 
-- Product interface screenshots come from the MERI-Lite repository. Their interface content uses synthetic examples.
-- The MERI mark appears once in each page header. Each supported coding agent uses its corresponding mark.
-- Codex, OpenCode, Pi, Antigravity and Grok marks come from the corresponding assets in `apps/desktop/src/assets/`.
-- The Cline mark comes from `apps/desktop/src/assets/cline.svg`.
-- The Claude mark comes from the Simple Icons package used by MERI. Simple Icons marks are released under CC0 1.0.
-- ACP is a protocol label, not a vendor mark.
+- The main call to action and social previews use the MERI conversation screenshot at assets/chat.png.
+- The browser tab uses the site favicon at assets/favicon.svg.
+- Older screenshots and vendor icon assets remain available in the repository. The landing page does not display them.
 
-Product and company names and logos remain the property of their respective owners. Their use identifies supported integrations and does not imply sponsorship or endorsement.
+The screenshot comes from MERI and shows a synthetic task. Product and company names remain the property of their respective owners.
